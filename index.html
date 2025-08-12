@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio - Leo Saavedra Isuiza</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#sobre-mi">Sobre mí</a></li>
+            <li><a href="#habilidades">Habilidades</a></li>
+            <li><a href="#proyectos">Proyectos</a></li>
+            <li><a href="#portafolio">Portafolio</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <header id="inicio" class="header">
+        <div class="profile-container">
+            <img src="img/miperfil.jpg" alt="Foto de perfil" class="profile-pic" id="profilePic">
+            <h1 class="name">Leo Saavedra Isuiza</h1>
+            <p class="career">Estudiante de Ingenieria de Software con IA – SENATI</p>
+        </div>
+    </header>
+
+    <div id="imageModal" class="modal">
+        <span class="close">&times;</span>
+        <img class="modal-content" id="modalImg">
+    </div>
+
+
+    <section id="sobre-mi" class="about-section">
+        <h2>Sobre mí</h2>
+        <p class="intro">
+            Hola, soy Leo Saavedra Isuiza, desarrollador web en formación apasionado por crear interfaces atractivas y
+            funcionales.
+            Tengo experiencia con HTML, CSS, JavaScript y siempre busco aprender nuevas tecnologías para mejorar mis
+            proyectos.
+            Me gusta combinar la lógica de la programación con el diseño visual para ofrecer experiencias únicas.
+            Fuera de la computadora, disfruto aprender cosas nuevas y resolver retos creativos.
+        </p>
+        <div class="datos-intereses">
+
+            <div class="panel datos-personales">
+                <h2>Datos Personales</h2>
+                <p><span>Ubicación:</span> Iquitos, Perú</p>
+                <p><span>Edad:</span> 20 años</p>
+                <p><span>Email:</span> saavedraisuizaleo7@gmail.com</p>
+                <p><span>Teléfono:</span> +51 991 864 125</p>
+            </div>
+
+            <div class="panel intereses">
+                <h2>Intereses</h2>
+                <div class="grid-intereses">
+                    <div class="item-interes"><span>🎮</span>Videojuegos</div>
+                    <div class="item-interes"><span>🎵</span>Música</div>
+                    <div class="item-interes"><span>⚽</span>Deportes</div>
+                    <div class="item-interes"><span>💻</span>Programación</div>
+                </div>
+            </div>
+
+        </div>
+
+        <section id="habilidades">
+            <h2>Habilidades</h2>
+            <div class="skill">
+                <p>HTML5</p>
+                <div class="progress-bar"><span data-skill="90"></span></div>
+            </div>
+            <div class="skill">
+                <p>CSS3</p>
+                <div class="progress-bar"><span data-skill="85"></span></div>
+            </div>
+            <div class="skill">
+                <p>JavaScript</p>
+                <div class="progress-bar"><span data-skill="80"></span></div>
+            </div>
+            <div class="skill">
+                <p>Bootstrap</p>
+                <div class="progress-bar"><span data-skill="75"></span></div>
+            </div>
+            <div class="skill">
+                <p>PHP</p>
+                <div class="progress-bar"><span data-skill="70"></span></div>
+            </div>
+        </section>
+
+
+
+    </section>
+
+    <section id="proyectos" class="projects-section">
+        <h2>Mis Proyectos</h2>
+        <p>Próximamente agregaré mis trabajos destacados aquí.</p>
+    </section>
+
+    <section id="portafolio">
+        <h2>PORTFOLIO</h2>
+        <div class="portfolio-grid">
+            <div class="portfolio-item">
+                <img src="img/computer.jpg" alt="Proyecto 1">
+                <div class="portfolio-overlay">Programador</div>
+            </div>
+            <div class="portfolio-item">
+                <img src="img/Inge.jpg" alt="Proyecto 2">
+                <div class="portfolio-overlay">Programador</div>
+            </div>
+            <div class="portfolio-item">
+                <img src="img/informatico.jpg" alt="Proyecto 3">
+                <div class="portfolio-overlay">Programador</div>
+            </div>
+            <div class="portfolio-item">
+                <img src="img/programador.jpg" alt="Proyecto 4">
+                <div class="portfolio-overlay">Programador</div>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="contacto">
+        <h2>Contacto</h2>
+        <p>¡Hablemos! Puedes escribirme por correo, llamarme o dejarme un mensaje aquí.</p>
+
+        <div class="info-contacto">
+            <p>📧 <a href="mailto:saavedraisuizaleo7@gmail.com">saavedraisuizaleo7@gmail.com</a></p>
+            <p>📱 <a href="tel:+51991864125">+51 991 864 125</a></p>
+            <p>📍 Iquitos, Perú</p>
+        </div>
+
+        <form action="#" method="post">
+            <input type="text" name="nombre" placeholder="Tu nombre" required>
+            <input type="email" name="email" placeholder="Tu correo" required>
+            <textarea name="mensaje" placeholder="Escribe tu mensaje..." required></textarea>
+            <button type="submit">Enviar</button>
+        </form>
+    </section>
+
+
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
